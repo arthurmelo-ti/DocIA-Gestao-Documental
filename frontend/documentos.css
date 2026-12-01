@@ -1,0 +1,75 @@
+.pagina-documentos {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 70px 24px;
+}
+
+.etiqueta {
+    color: #166534;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.pagina-documentos h1 {
+    color: #142D24;
+    font-size: 36px;
+    margin: 18px 0;
+}
+
+.descricao {
+    color: #52665A;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+#status-documentos {
+    color: #52665A;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.grid-documentos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 20px;
+}
+
+.documento-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E1EAE3;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+.documento-card h2 {
+    font-size: 17px;
+    color: #142D24;
+    margin-bottom: 15px;
+}
+
+.documento-card p {
+    font-size: 13px;
+    color: #52665A;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+.documento-card span {
+    display: inline-block;
+    background-color: #E8F3EA;
+    color: #166534;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    .pagina-documentos {
+        padding: 40px 20px;
+    }
+
+    .pagina-documentos h1 {
+        font-size: 28px;
+    }
+}

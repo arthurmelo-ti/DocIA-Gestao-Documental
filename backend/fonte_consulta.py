@@ -1,4 +1,3 @@
-
 class FonteConsulta:
     def __init__(self, id_fonte, trecho_utilizado, pagina, versao_documento, resposta):
         self.id_fonte = id_fonte

@@ -1,0 +1,213 @@
+/* PÁGINA DE CONSULTAS */
+
+.consulta-container {
+    min-height: calc(100vh - 76px);
+    background-color: #F3F7F4;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding: 90px 24px;
+}
+
+.consulta-card {
+    background-color: #FFFFFF;
+    border: 1px solid #E1EAE3;
+    border-radius: 16px;
+
+    padding: 40px;
+    width: 100%;
+    max-width: 750px;
+}
+
+.consulta-etiqueta {
+    color: #166534;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.consulta-card h1 {
+    font-size: 36px;
+    color: #142D24;
+    margin: 18px 0;
+}
+
+.consulta-descricao {
+    color: #52665A;
+    font-size: 15px;
+    line-height: 1.7;
+    margin-bottom: 35px;
+}
+
+/* FORMULÁRIO */
+
+#form-consulta {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#form-consulta label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #142D24;
+}
+
+#pergunta {
+    width: 100%;
+    padding: 16px;
+
+    border: 1px solid #D6E3D9;
+    border-radius: 10px;
+
+    font-family: inherit;
+    font-size: 14px;
+    line-height: 1.6;
+
+    resize: vertical;
+}
+
+#pergunta:focus {
+    outline: 2px solid #166534;
+    outline-offset: 2px;
+}
+
+#btn-enviar {
+    background-color: #166534;
+    color: white;
+
+    border: none;
+    border-radius: 9px;
+
+    padding: 15px 24px;
+    font-size: 14px;
+    font-weight: 600;
+
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+#btn-enviar:hover {
+    background-color: #104D28;
+}
+
+/* RESPOSTA */
+
+#resultado {
+    margin-top: 30px;
+    color: #142D24;
+    font-size: 14px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .consulta-container {
+        padding: 35px 16px;
+    }
+
+    .consulta-card {
+        padding: 25px 20px;
+    }
+
+    .consulta-card h1 {
+        font-size: 28px;
+    }
+
+    #btn-enviar {
+        width: 100%;
+    }
+}
+
+/* RESULTADOS DAS CONSULTAS */
+
+#resultado {
+    margin-top: 30px;
+}
+
+.resultado-titulo {
+    font-size: 20px;
+    font-weight: 700;
+    color: #102c25;
+    margin-bottom: 20px;
+}
+
+.resultado-cartao {
+    background-color: #ffffff;
+    border: 1px solid #dce7de;
+    border-left: 4px solid #146c3b;
+    border-radius: 10px;
+
+    padding: 20px;
+    margin-bottom: 16px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+}
+
+.resultado-documento {
+    display: block;
+    font-size: 13px;
+    color: #146c3b;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.resultado-pagina {
+    font-size: 16px;
+    color: #102c25;
+    margin-bottom: 12px;
+}
+
+.resultado-trecho {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #52665b;
+    overflow-wrap: anywhere;
+}
+
+/* RESPOSTA DA INTELIGÊNCIA ARTIFICIAL */
+
+.resposta-ia-cartao {
+    background: #f0f8f2;
+    border: 1px solid #c9e3d0;
+    border-left: 4px solid #146c3b;
+    border-radius: 12px;
+
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+.resposta-ia-cartao h2 {
+    color: #146c3b;
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.resposta-ia-texto {
+    color: #233b2d;
+    font-size: 15px;
+    line-height: 1.9;
+
+    white-space: pre-line;
+    overflow-wrap: anywhere;
+}
+
+.resultado-titulo {
+    margin-top: 25px;
+    margin-bottom: 18px;
+}
+
+@media (max-width: 600px) {
+
+    .resposta-ia-cartao {
+        padding: 18px;
+    }
+
+    .resposta-ia-cartao h2 {
+        font-size: 18px;
+    }
+
+}

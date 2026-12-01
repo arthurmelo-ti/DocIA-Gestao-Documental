@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cadastrar Documento | DocIA</title>
+
+    <link rel="stylesheet" href="cadastro.css">
+    <script src="cadastro.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="/" class="logo">DocIA</a>
+
+            <a href="/documentos.html" class="btn-voltar">
+                Ver documentos
+            </a>
+        </nav>
+    </header>
+
+    <main class="pagina-cadastro">
+
+        <div class="cabecalho-pagina">
+            <span>GESTÃO DOCUMENTAL</span>
+
+            <h1>Cadastrar documento</h1>
+
+            <p>
+                Adicione documentos e procedimentos à base
+                de conhecimento do DocIA.
+            </p>
+        </div>
+
+        <form id="form-cadastro" enctype="multipart/form-data">
+
+            <div class="campo">
+                <label for="titulo">Título do documento</label>
+
+                <input
+                    type="text"
+                    id="titulo"
+                    name="titulo"
+                    placeholder="Ex.: Manual de Configuração do Outlook"
+                    required
+                >
+            </div>
+
+            <div class="campo">
+                <label for="descricao">Descrição</label>
+
+                <textarea
+                    id="descricao"
+                    name="descricao"
+                    placeholder="Descreva o conteúdo deste documento..."
+                    rows="4"
+                ></textarea>
+            </div>
+
+            <div class="linha-campos">
+
+                <div class="campo">
+                    <label for="id_setor">Setor</label>
+
+                    <select id="id_setor" name="id_setor" required>
+                        <option value="">Carregando setores...</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label for="id_categoria">Categoria</label>
+
+                    <select id="id_categoria" name="id_categoria" required>
+                        <option value="">Carregando categorias...</option>
+                    </select>
+                </div>
+
+            </div>
+
+            <div class="campo">
+                <label for="arquivo">Arquivo PDF</label>
+
+                <input
+                    type="file"
+                    id="arquivo"
+                    name="arquivo"
+                    accept=".pdf,application/pdf"
+                    required
+                >
+
+                <small>
+                    Formato permitido: PDF. Tamanho máximo: 10 MB.
+                </small>
+            </div>
+
+            <button type="submit" id="btn-cadastrar">
+                Cadastrar documento →
+            </button>
+
+            <p id="mensagem-cadastro" role="status" aria-live="polite"></p>
+
+        </form>
+
+    </main>
+
+</body>
+</html>

@@ -6,3 +6,12 @@ venv/
 *.db
 *.sqlite3
 uploads/
+*.db-journal
+*.db-wal
+*.db-shm
+backend/dados/cache_documentos/
+# Cache e dados gerados localmente
+backend/dados/*.json
+
+# Configuracoes locais do VS Code
+.vscode/

@@ -35,7 +35,7 @@ categoria.alterar("Procedimento", "Procedimentos internos da empresa")
 print("Categoria atualizada:", categoria.nome)
 
 
-print("\n--- TESTE DE DOCUMENTOS ---")
+print("\n<^> TESTE DE DOCUMENTOS <^>")
 
 categoria_manual = Categoria(2, "Manual", "Manuais internos")
 

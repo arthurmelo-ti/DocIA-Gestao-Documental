@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assistente DocIA</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="consulta.css">
+
+    <script src="consulta.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="/" class="logo">DocIA</a>
+            <a href="/" class="btn-acessar">Voltar ao início</a>
+        </nav>
+    </header>
+
+    <main class="consulta-container">
+
+        <section class="consulta-card">
+
+            <span class="consulta-etiqueta">
+                ✦ ASSISTENTE DOCIA
+            </span>
+
+            <h1>Como posso ajudar?</h1>
+
+            <p class="consulta-descricao">
+                Faça uma pergunta sobre os documentos e
+                procedimentos da sua empresa.
+            </p>
+
+            <form id="form-consulta">
+
+                <label for="pergunta">
+                    Sua pergunta
+                </label>
+
+                <textarea
+                    id="pergunta"
+                    name="pergunta"
+                    placeholder="Ex: Como solicitar o reembolso de uma despesa?"
+                    rows="4"
+                    required
+                ></textarea>
+
+                <button type="submit" id="btn-enviar">
+                    Enviar pergunta →
+                </button>
+
+            </form>
+
+            <div id="resultado" aria-live="polite"></div>
+
+        </section>
+
+    </main>
+
+</body>
+</html>

@@ -1,0 +1,249 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8faf8;
+    color: #102c25;
+    line-height: 1.6;
+}
+
+
+/* CABEÇALHO */
+
+.header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e0e8e1;
+    padding: 20px 30px;
+}
+
+.navbar {
+    max-width: 1100px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #102c25;
+    text-decoration: none;
+}
+
+.btn-voltar {
+    background-color: #146c3b;
+    color: white;
+
+    padding: 10px 20px;
+    border-radius: 8px;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: background-color 0.2s;
+}
+
+.btn-voltar:hover {
+    background-color: #0d512c;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+.pagina-cadastro {
+    max-width: 850px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.cabecalho-pagina {
+    margin-bottom: 30px;
+}
+
+.cabecalho-pagina span {
+    color: #146c3b;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.cabecalho-pagina h1 {
+    font-size: 38px;
+    margin: 12px 0;
+    line-height: 1.2;
+}
+
+.cabecalho-pagina p {
+    color: #5b6d64;
+    font-size: 16px;
+}
+
+
+/* FORMULÁRIO */
+
+#form-cadastro {
+    background-color: white;
+
+    padding: 35px;
+
+    border: 1px solid #dce7de;
+    border-radius: 14px;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.03);
+}
+
+.campo {
+    margin-bottom: 24px;
+}
+
+.campo label {
+    display: block;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    margin-bottom: 8px;
+}
+
+.campo input,
+.campo textarea,
+.campo select {
+    width: 100%;
+
+    padding: 13px 15px;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    color: #102c25;
+    background-color: white;
+
+    border: 1px solid #ccd9cf;
+    border-radius: 8px;
+
+    outline: none;
+
+    transition: border-color 0.2s;
+}
+
+.campo input:focus,
+.campo textarea:focus,
+.campo select:focus {
+    border-color: #146c3b;
+    box-shadow: 0 0 0 3px rgba(20, 108, 59, 0.1);
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.campo small {
+    display: block;
+    margin-top: 8px;
+
+    font-size: 12px;
+    color: #708077;
+}
+
+
+/* CAMPOS LADO A LADO */
+
+.linha-campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+
+/* BOTÃO DE CADASTRO */
+
+#btn-cadastrar {
+    background-color: #146c3b;
+    color: white;
+
+    padding: 14px 25px;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: background-color 0.2s;
+}
+
+#btn-cadastrar:hover {
+    background-color: #0d512c;
+}
+
+#btn-cadastrar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* MENSAGENS */
+
+#mensagem-cadastro {
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+#mensagem-cadastro.sucesso {
+    color: #146c3b;
+    font-weight: bold;
+}
+
+#mensagem-cadastro.erro {
+    color: #b42318;
+    font-weight: bold;
+}
+
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 15px;
+    }
+
+    .logo {
+        font-size: 20px;
+    }
+
+    .btn-voltar {
+        padding: 9px 12px;
+        font-size: 13px;
+    }
+
+    .pagina-cadastro {
+        margin: 35px auto;
+    }
+
+    .cabecalho-pagina h1 {
+        font-size: 30px;
+    }
+
+    #form-cadastro {
+        padding: 22px;
+    }
+
+    .linha-campos {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    #btn-cadastrar {
+        width: 100%;
+    }
+}
